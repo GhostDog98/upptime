@@ -1,7 +1,7 @@
 url: https://api.ghostoverflow.gay/endpoints?token=$HEADER_SECRET
 status: up
 code: 200
-responseTime: 959
-lastUpdated: 2026-12-22T03:45:25.773Z
+responseTime: 1570
+lastUpdated: 2026-12-23T03:13:21.656Z
 startTime: 2025-08-12T14:57:27.580Z
 generator: Upptime <https://github.com/upptime/upptime>
