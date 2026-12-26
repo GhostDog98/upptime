@@ -1,7 +1,7 @@
 url: https://ghostoverflow.gay?token=$HEADER_SECRET
-status: down
-code: 523
-responseTime: 2786
-lastUpdated: 2026-12-26T02:51:47.590Z
+status: up
+code: 200
+responseTime: 789
+lastUpdated: 2026-12-26T07:30:18.108Z
 startTime: 2025-08-12T14:57:26.629Z
 generator: Upptime <https://github.com/upptime/upptime>
