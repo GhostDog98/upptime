@@ -1,7 +1,7 @@
 url: https://jellyfin.ghostoverflow.gay/web/?token=$HEADER_SECRET
 status: up
 code: 200
-responseTime: 959
-lastUpdated: 2027-01-01T03:40:36.011Z
+responseTime: 636
+lastUpdated: 2027-01-02T03:15:36.123Z
 startTime: 2025-08-12T14:57:28.803Z
 generator: Upptime <https://github.com/upptime/upptime>
